@@ -193,7 +193,6 @@ h1 {
 .bio { display: flex; gap: 1.5rem; align-items: center; margin-block: 1.5rem 2rem; }
 .portrait-mat { flex: 0 0 29%; padding: .4rem; background: #e0e4d3; border: 1px solid #c6ceb9; }
 .bio p { color: var(--muted); }
-.role { display: block; margin-top: .25rem; }
 
 .section { padding-block: 2.5rem clamp(4rem, 7vw, 6.5rem); border-top: 1px solid var(--line); }
 .section-heading {
@@ -260,8 +259,7 @@ h2 { font-size: clamp(3.2rem, 6.1vw, 6rem); line-height: .94; letter-spacing: -.
   padding: clamp(1.5rem, 5.25vw, 4.5rem);
 }
 
-.contact-email, .contact li a, .site-footer a { display: inline-flex; align-items: center; gap: .4rem; }
-.contact-email { margin-top: 1rem; font-size: 1rem; }
+.contact li a, .site-footer a { display: inline-flex; align-items: center; gap: .4rem; }
 .contact ul { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; font-size: .9rem; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; color: var(--muted); font-size: .85rem; }
 .site-footer small { font-size: inherit; }
